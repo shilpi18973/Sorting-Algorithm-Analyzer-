@@ -1,0 +1,13 @@
+Algorithm,Size,Time
+Bubble,100,0
+Bubble,500,2
+Bubble,1000,2
+Bubble,5000,25
+Insertion,100,0
+Insertion,500,1
+Insertion,1000,1
+Insertion,5000,5
+Merge,100,0
+Merge,500,0
+Merge,1000,0
+Merge,5000,3
